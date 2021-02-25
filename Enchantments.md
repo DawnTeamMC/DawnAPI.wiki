@@ -1,8 +1,8 @@
-- [Telekinesis](#Telekinesis)
-- [Curse of Ignorance](#Curse-of-Ignorance)
+- [❓ Telekinesis](#Telekinesis)
+- [🔮 Curse of Ignorance](#Curse-of-Ignorance)
 
 ## Telekinesis
-`dawn:telekinesis`
+❓ `dawn:telekinesis`
 
 The telekinesis enchantment can be applied to all swords.
 
@@ -11,7 +11,7 @@ When a mob is killed with a weapon enchanted with telekinesis, the loots of the 
 Telekinesis II will also teleport experience orbs.
 
 ## Curse of Ignorance
-`dawn:ignorance_curse`
+🔮 `dawn:ignorance_curse`
 
 The curse of ignorance can be applied to any item.
 
