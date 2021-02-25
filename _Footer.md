@@ -1,6 +1,6 @@
 ## Links
-* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/wild-explorer)
-* [Modrinth](https://modrinth.com/mod/wild_explorer)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/dawn)
+* [Modrinth](https://modrinth.com/mod/dawn)
 
 ## Our other mods
 * [🌳 Wild Explorer](https://github.com/DawnTeamMC/WildExplorer/wiki)
