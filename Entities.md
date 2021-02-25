@@ -13,4 +13,4 @@ It can be set to display any block state, have any explosion strength and fuse t
 
 The **flying block** entity is very similar to the falling block entity. Instead of falling down, it actually flies up.
 
-It is as customisable (using commands) as the falling block.
+It is as customisable as the falling block.
