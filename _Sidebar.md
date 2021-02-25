@@ -1,4 +1,4 @@
-# [![Dawn API](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/header.png)](https://github.com/DawnTeamMC/DawnAPI/wiki/Home)
+# [![Dawn API](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/dawn_api/header.png)](https://github.com/DawnTeamMC/DawnAPI/wiki/Home)
 
 ## Features
 * [Effects](https://github.com/DawnTeamMC/DawnAPI/wiki/Effects)
