@@ -1,16 +1,28 @@
-- [💣 Custom TNT](#Custom-TNT)
-- [🎈 Flying Block](#Flying-Block)
+- [💔 /health](#health)
+- [🍖 /foodbar](#foodbar)
+- [💨 /motion](#motion)
 
-## Custom TNT
-💣 `dawn:custom_tnt`
+## /health
+💔 Syntax:
+- `/health add <targets> <amount>`
+  - Adds `<amount>` health points to the `<targets>`.
+- `/health set <targets> <amount>`
+  - Set `<amount>` health points to the `<targets>`.
+- `/health query <target>`
+  - Queries the health points of the `<target>`.
 
-The **custom TNT** entity is an extension of the vanilla TNT entity.
+## /foodbar
+🍖 Syntax:
+- `/foodbar add (food|saturation) <targets> <amount>`
+  - Adds `<amount>` food/saturation points to the `<targets>`.
+- `/foodbar set (food|saturation) <targets> <amount>`
+  - Set `<amount>` food/saturation points to the `<targets>`.
+- `/foodbar query (food|saturation) <target>`
+  - Queries the food/saturation points of the `<target>`.
 
-It can be set to display any block state, have any explosion strength and fuse time.
-
-## Flying Block
-🎈 `dawn:flying_block`
-
-The **flying block** entity is very similar to the falling block entity. Instead of falling down, it actually flies up.
-
-It is as customisable as the falling block.
+## /motion
+💨 Syntax:
+- `/motion add <targets> <x> <y> <z>`
+  - Adds `<x> <y> <z>` to the motion of `<targets>`.
+- `/motion set <targets> <x> <y> <z>`
+  - Sets `<x> <y> <z>` to the motion of `<targets>`.
