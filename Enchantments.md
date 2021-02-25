@@ -1,5 +1,5 @@
 - [Telekinesis](#Telekinesis)
-- [Curse of Ignorance](#Curse of Ignorance)
+- [Curse of Ignorance](#Curse-of-Ignorance)
 
 ## Telekinesis
 `dawn:telekinesis`
