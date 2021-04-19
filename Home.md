@@ -5,7 +5,7 @@
 > API that facilitates the creation of features.
 
 ## Features
-Most of the following features cannot be found when only playing with the Dawn API installed. Instead, they might be used by the mods that depend on the API.
+Most of the following features cannot be naturally found when only playing with the Dawn API installed. Instead, they might be used by the mods that depend on the API.
 
 You can always use them with commands.
 
