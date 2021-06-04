@@ -5,6 +5,6 @@
 ## Our other mods
 * [🌳 Promenade](https://github.com/DawnTeamMC/Promenade/wiki)
 * [🥪 Culinaire](https://github.com/DawnTeamMC/Culinaire/wiki)
+* [🧱 Artisanat](https://github.com/DawnTeamMC/Artisanat/wiki)
 * [🍄 Mubble](https://github.com/DawnTeamMC/Mubble/wiki)
-* [🧱 NookBuild](https://github.com/DawnTeamMC/NookBuild/wiki)
 * [💎 Universal Ores](https://github.com/DawnTeamMC/UniversalOres/wiki)
